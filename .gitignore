@@ -1,0 +1,6 @@
+.playwright-mcp/
+
+# Keep local database contents out of source control.
+web/database/*.sqlite
+web/database/*.sqlite-*
+web/database/*.db
